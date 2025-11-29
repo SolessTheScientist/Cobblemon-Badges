@@ -1,0 +1,44 @@
+{
+	"schemaVersion": 1,
+	"id": "cobblemon-badges",
+	"version": "${version}",
+	"name": "Cobblemon Badges",
+	"description": "Adds badges from gen 1-6 to minecraft for my modpack",
+	"authors": [
+		"SOless"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/cobblemon-badges/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"io.github.solessthescientist.cobblemonbadges.CobblemonBadges"
+		],
+		"client": [
+			"io.github.solessthescientist.cobblemonbadges.CobblemonBadgesClient"
+		],
+		"fabric-datagen": [
+			"io.github.solessthescientist.cobblemonbadges.CobblemonBadgesDataGenerator"
+		]
+	},
+	"mixins": [
+		"cobblemon-badges.mixins.json",
+		{
+			"config": "cobblemon-badges.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
